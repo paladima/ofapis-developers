@@ -45,6 +45,10 @@ console.log("Notification count retrieved");
 
 These small clients return the data field. Lists and audiences use the first page with server defaults. HTTP failures expose a numeric status on the exception. The clients do not retry, follow redirects, send messages or log payloads.
 
+## Install the MCP bundle
+
+[Download the OFAPIS MCP bundle](https://github.com/paladima/ofapis-developers/releases/download/v1.0.0/ofapis-mcp.mcpb) and open it in a compatible desktop client. The bundle enables guide search and reading only. Documents are retrieved from ofapis.com. For optional account tools use the source setup below.
+
 ## Run the local MCP server
 
 Use Node.js 20+ and run npm ci --ignore-scripts in the full source directory. Configure your stdio host with an absolute path to mcp.mjs. Use the full path to node if your desktop client has a limited PATH.
@@ -64,3 +68,7 @@ Import ofapis.postman_collection.json. Define local variables accountId and ofap
 ## Verify
 
 Run python3 -m unittest and npm test after installing dependencies. TEST_LIVE=1 npm test also retrieves public documentation. Tests use mock data for all account calls.
+
+## Contact
+
+For directories, integrations and general inquiries, email [info@ofapis.com](mailto:info@ofapis.com). For technical assistance, contact [support@ofapis.com](mailto:support@ofapis.com). Never send API tokens by email.

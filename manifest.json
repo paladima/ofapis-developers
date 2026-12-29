@@ -1,0 +1,20 @@
+{
+  "manifest_version": "0.3",
+  "name": "ofapis",
+  "display_name": "OFAPIS Developer Guides",
+  "version": "1.0.0",
+  "description": "Search and read independent ofapis OnlyFans API documentation from an MCP client.",
+  "author": {"name": "ofapis", "email": "info@ofapis.com", "url": "https://ofapis.com"},
+  "homepage": "https://ofapis.com/onlyfans-api-mcp",
+  "repository": {"type": "git", "url": "https://github.com/paladima/ofapis-developers"},
+  "server": {
+    "type": "node",
+    "entry_point": "mcp.mjs",
+    "mcp_config": {"command": "node", "args": ["${__dirname}/mcp.mjs"], "env": {"OFAPIS_ENABLE_ACCOUNT": "0"}}
+  },
+  "tools": [
+    {"name":"search_guides","description":"Find guides by keyword."},
+    {"name":"read_guide","description":"Read a guide in Markdown by site path."}
+  ],
+  "keywords": ["ofapis","api","documentation","onlyfans-api"]
+}

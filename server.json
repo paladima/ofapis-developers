@@ -1,0 +1,15 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.paladima/ofapis",
+  "title": "OFAPIS Developer Guides",
+  "description": "Search and read independent ofapis OnlyFans API guides in Markdown. No account token required.",
+  "repository": {"url": "https://github.com/paladima/ofapis-developers", "source": "github"},
+  "websiteUrl": "https://ofapis.com/onlyfans-api-mcp",
+  "version": "1.0.0",
+  "packages": [{
+    "registryType": "mcpb",
+    "identifier": "https://github.com/paladima/ofapis-developers/releases/download/v1.0.0/ofapis-mcp.mcpb",
+    "fileSha256": "a5fd65915a1bd1452a1fa1c804bd200aaab0e1b93bc576a6a1467c631e475485",
+    "transport": {"type":"stdio"}
+  }]
+}

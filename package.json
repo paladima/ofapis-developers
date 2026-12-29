@@ -1,0 +1,42 @@
+{
+  "name": "ofapis",
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node mcp.mjs",
+    "test": "node --test test.mjs"
+  },
+  "description": "Read-only Node.js SDK for linked creator accounts via the independent ofapis OnlyFans API",
+  "homepage": "https://ofapis.com/onlyfans-api-sdk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paladima/ofapis-developers.git"
+  },
+  "bugs": "https://github.com/paladima/ofapis-developers/issues",
+  "keywords": [
+    "ofapis",
+    "onlyfans",
+    "sdk",
+    "api"
+  ],
+  "main": "./ofapis.mjs",
+  "types": "./ofapis.d.mts",
+  "exports": {
+    ".": {
+      "types": "./ofapis.d.mts",
+      "import": "./ofapis.mjs"
+    }
+  },
+  "files": [
+    "ofapis.mjs",
+    "ofapis.d.mts"
+  ],
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "4.6.7"
+  }
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ofapis"
+version = "1.0.0"
+description = "Read-only Python SDK for linked creator accounts via the independent ofapis OnlyFans API"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name="ofapis"}]
+keywords = ["ofapis", "onlyfans", "api", "sdk"]
+
+[project.urls]
+Homepage = "https://ofapis.com/"
+Documentation = "https://ofapis.com/onlyfans-api-sdk"
+Repository = "https://github.com/paladima/ofapis-developers"
+Issues = "https://github.com/paladima/ofapis-developers/issues"
+
+[tool.setuptools]
+py-modules = ["ofapis"]

@@ -1,0 +1,53 @@
+{
+  "info": {
+    "name": "ofapis \u2022 Read-only examples",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{ofapisToken}}",
+        "type": "string"
+      }
+    ]
+  },
+  "item": [
+    {
+      "name": "Profile",
+      "request": {
+        "method": "GET",
+        "url": "https://api.ofapis.com/api/public/v1/accounts/{{accountId}}/me"
+      }
+    },
+    {
+      "name": "Notification count",
+      "request": {
+        "method": "GET",
+        "url": "https://api.ofapis.com/api/public/v1/accounts/{{accountId}}/notifications/count"
+      }
+    },
+    {
+      "name": "Lists",
+      "request": {
+        "method": "GET",
+        "url": "https://api.ofapis.com/api/public/v1/accounts/{{accountId}}/lists"
+      }
+    },
+    {
+      "name": "Subscribers",
+      "request": {
+        "method": "GET",
+        "url": "https://api.ofapis.com/api/public/v1/accounts/{{accountId}}/subscribers"
+      }
+    },
+    {
+      "name": "Following",
+      "request": {
+        "method": "GET",
+        "url": "https://api.ofapis.com/api/public/v1/accounts/{{accountId}}/following"
+      }
+    }
+  ]
+}
